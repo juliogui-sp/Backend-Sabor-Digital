@@ -19,4 +19,8 @@ public class Dish {
     private Double price;
 
     private String urlImage;
+
+    @ManyToOne
+    @JoinColumn(name = "categoria_id")
+    private Categoria categoria;
 }
